@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I am Will Stabile 👋
 
 Computer Science student at the University of Maryland, Baltimore County with coursework in data structures, operating systems, computer architecture, data science and machine learning. I currently serve as a Teaching Fellow for CMSC 202 (Computer Science II), supporting students in learning core programming and data structures concepts.
 My technical work focuses on full-stack development, AI systems, and backend infrastructure. I have built projects using Python, PyTorch, React, Node.js, Flask, and PostgreSQL, including an AI fishing prediction system trained on historical data and a resume evaluation platform that integrates large language models with job scraping and resume parsing.
